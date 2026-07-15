@@ -1,0 +1,7 @@
+# Loom
+
+> Loom is an AI interview coach. Users pick a target role and level, get tailored questions, and receive rubric-scored feedback with strengths, gaps, and model answers.
+
+## Pages
+- [Home](/): Product overview and how it works.
+- [Sign in](/auth): Sign in or create an account.
